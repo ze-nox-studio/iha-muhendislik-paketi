@@ -1,0 +1,106 @@
+{
+  "checked_at": "2026-12-24T20:03:00Z",
+  "python_executable": "C:\\Python314\\python.exe",
+  "python_version": "3.14.7",
+  "disk_free_c_gb": 24.5,
+  "kicad-cli": {
+    "installed": true,
+    "version": "10.0.9",
+    "path": "C:\\Users\\ZENOX\\AppData\\Local\\Programs\\KiCad\\10.0\\bin\\kicad-cli.exe",
+    "gui_path": "C:\\Users\\ZENOX\\AppData\\Local\\Programs\\KiCad\\10.0\\bin\\kicad.exe",
+    "on_path": false,
+    "install_method": "winget (KiCad.KiCad 10.0.9, silent)",
+    "verified_smoke_test": "kicad-cli.exe --version -> 10.0.9 (exit 0)",
+    "notes": "Installed per-user under AppData\\Local\\Programs\\KiCad\\10.0\\bin; invoke via full path from this file."
+  },
+  "blender": {
+    "installed": true,
+    "version": "5.3.1",
+    "path": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+    "on_path": false,
+    "install_method": "winget (BlenderFoundation.Blender 5.3.1, silent)",
+    "verified_smoke_test": "blender.exe --version -> Blender 5.3.1 (exit 0)"
+  },
+  "freecadcmd": {
+    "installed": true,
+    "version": "26.3.0",
+    "path": "C:\\Users\\ZENOX\\AppData\\Local\\Programs\\FreeCAD 26.3\\bin\\freecadcmd.exe",
+    "gui_path": "C:\\Users\\ZENOX\\AppData\\Local\\Programs\\FreeCAD 26.3\\bin\\freecad.exe",
+    "on_path": false,
+    "install_method": "winget (FreeCAD.FreeCAD 26.3, silent)",
+    "verified_smoke_test": "freecadcmd.exe --version -> FreeCAD 26.3.0 Revision: 20261203 (exit 0)",
+    "notes": "Installed per-user under AppData\\Local\\Programs\\FreeCAD 26.3\\bin."
+  },
+  "gmsh": {
+    "installed": true,
+    "version": "5.0.0",
+    "path": "C:\\Python314\\Scripts\\gmsh.bat",
+    "module_path": "C:\\Python314\\Lib\\site-packages\\gmsh.py",
+    "on_path": true,
+    "install_method": "pre-installed (pip)",
+    "verified_smoke_test": "gmsh.bat --version -> 5.0.0 (exit 0)"
+  },
+  "ccx": {
+    "installed": true,
+    "version": "2.23",
+    "path": "C:\\Users\\ZENOX\\.gemini\\antigravity\\tools\\calculix\\calculix_2.23_4win\\ccx_static.exe",
+    "companion_bins": {
+      "cgx_static": "C:\\Users\\ZENOX\\.gemini\\antigravity\\tools\\calculix\\calculix_2.23_4win\\cgx_STATIC.exe",
+      "tetgen": "C:\\Users\\ZENOX\\.gemini\\antigravity\\tools\\calculix\\calculix_2.23_4win\\tetgen.exe"
+    },
+    "on_path": false,
+    "install_method": "official portable zip (https://www.dhondt.de/calculix_2.23_4win.zip)",
+    "verified_smoke_test": "ccx_static.exe -v -> Version 2.23; C3D8 1-element static solve -> Job finished (0.018s, exit 0, .frd generated)",
+    "notes": "Use ccx_static.exe (no missing DLLs). ccx_dynamic.exe exits with 0xC0000135 due to missing runtime DLLs."
+  },
+  "ngspice": {
+    "installed": true,
+    "version": "47",
+    "path": "C:\\Users\\ZENOX\\.gemini\\antigravity\\tools\\ngspice\\Spice64\\bin\\ngspice_con.exe",
+    "gui_path": "C:\\Users\\ZENOX\\.gemini\\antigravity\\tools\\ngspice\\Spice64\\bin\\ngspice.exe",
+    "on_path": false,
+    "install_method": "official portable 7z (SourceForge ngspice-47_64.7z, extracted via official 7zr.exe)",
+    "verified_smoke_test": "ngspice_con.exe -b voltage divider -> v(in)=12.0, v(out)=6.0 (exit 0)"
+  },
+  "aerosandbox": {
+    "installed": true,
+    "version": "4.3.1",
+    "path": "C:\\Python314\\Lib\\site-packages\\aerosandbox\\__init__.py",
+    "python_executable": "C:\\Python314\\python.exe",
+    "on_path": true,
+    "install_method": "pip install aerosandbox (C:\\Python314\\python.exe)",
+    "dependencies_installed": {
+      "casadi": "3.8.2",
+      "neuralfoil": "0.4.1",
+      "dill": "0.4.1",
+      "seaborn": "0.13.2"
+    },
+    "verified_smoke_test": "VortexLatticeMethod naca2412 wing alpha=3deg -> CL=0.3823, CDi=0.00824"
+  },
+  "scipy": {
+    "installed": true,
+    "version": "1.18.1",
+    "path": "C:\\Users\\ZENOX\\AppData\\Roaming\\Python\\Python314\\site-packages\\scipy\\__init__.py",
+    "python_executable": "C:\\Python314\\python.exe",
+    "on_path": true,
+    "install_method": "pre-installed (pip)",
+    "verified_smoke_test": "import scipy -> 1.18.1"
+  },
+  "build123d": {
+    "installed": true,
+    "version": "0.13.0",
+    "path": "C:\\Users\\ZENOX\\AppData\\Roaming\\Python\\Python314\\site-packages\\build123d\\__init__.py",
+    "python_executable": "C:\\Python314\\python.exe",
+    "on_path": true,
+    "install_method": "pre-installed (pip)",
+    "verified_smoke_test": "import build123d -> 0.13.0"
+  },
+  "extras": {
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "ezdxf": "1.4.5",
+    "trimesh": "5.2.2",
+    "bd_warehouse": "0.4.0",
+    "OCP": "8.0.1.1"
+  }
+}
